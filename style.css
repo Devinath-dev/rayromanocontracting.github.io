@@ -1,0 +1,104 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+nav{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content: space-between;
+    padding:40px;
+    height:120;
+    box-sizing:border-box;
+}
+.paragraph-container{
+    display:flex;
+    gap:40px;
+}
+.image{
+    height:100px;
+    width:100px;
+}
+.home-section{
+    background-image:url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1510764242245-JIWZSYBY8CYHZBOEUGAM/Ray+Romano+Loft+renovation+nyc+brooklyn+hamptons+luxury+construction.jpg?format=2500w");
+    height:900px;
+    background-size:cover;
+    box-sizing:border-box;
+    background-attachment:fixed;
+    padding:100px;
+}
+.home-section1{
+    background-image:url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1510764242245-JIWZSYBY8CYHZBOEUGAM/Ray+Romano+Loft+renovation+nyc+brooklyn+hamptons+luxury+construction.jpg?format=2500w");
+    height:900px;
+    background-size:cover;
+    box-sizing:border-box;
+    background-attachment:fixed;
+    padding:100px;
+};
+
+.heading{
+    background-color:whitesmoke;
+    padding:5px;
+    color:black;
+    font-family:Roboto;
+    margin-bottom:12px;
+    width:580px;
+    text-transform: uppercase;
+}
+.paragraph{
+    background-color: whitesmoke;
+    padding:5px;
+    color:black;
+    font-family:Roboto;
+    width:620px;
+}
+.content-container{
+    padding:150px;
+}
+.heading1{
+    text-transform: uppercase;
+}
+.home-section2{
+     background-image:url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1510766494470-KZDDR11SFE43N4RHTCLR/Ray+Romano+Hamptons+Sag+Harbor+renovation.jpg?format=2500w");
+    height:900px;
+    background-size:cover;
+    box-sizing:border-box;
+    background-attachment:fixed;
+    padding:100px;
+}
+.home-section3{
+     background-image:url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1511367750555-BQMOKM1VBYO8IKWMX44W/1040.JPG?format=2500w");
+    height:900px;
+    background-size:cover;
+    box-sizing:border-box;
+    background-attachment:fixed;
+    padding:100px;
+}
+.home-section4{
+    background-image:url("https://images.squarespace-cdn.com/content/v1/534444fbe4b0f9ffdd2ebc61/1510767064224-MG3QKU4EG3Y4TCIEHUZQ/Custom+Closet+Ray+Rompano+Contracting+NYC+Brooklyn+Upper+east+Side+NYC+renovation.jpg?format=2500w");
+    height:900px;
+    background-size:cover;
+    box-sizing:border-box;
+    background-attachment:fixed;
+    padding:100px;
+}
+.image-container{
+    display:flex;
+    flex-wrap:wrap;
+    padding:100px;
+    gap:20px;
+}
+.image1{
+    height:200px;
+}
+.black-container{
+    background-color:black;
+    color:white;
+    margin-top:100px;
+    margin-bottom:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:300px;
+    width:100vw;
+}
